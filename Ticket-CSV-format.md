@@ -1,4 +1,4 @@
-| ticket_id | title                  | content               | tagger1_id       | tagger2_id       | tagger3_id | 
-|-----------|------------------------|-----------------------|------------------|------------------|------------| 
-| 1         | Example Ticket Title 1 | Example Ticket Body 1 | tag1\|tag2\|tag3 |                  | tag4\|tag6 | 
-| 2         | Example Ticket Title 2 | Example Ticket Body 2 | tag1\|tag2\|tag3 | tag3\|tag4\|tag5 |            | 
+|ticket_url|tags|tagger_id|ticket_id|is_expert|is_sumo| 
+|:-----------:|:------------------------:|:-----------------------:|:------------------:|:------------------:|:------------:| 
+|https://support.mozilla.org/questions/1276631|prefereces;ui;ux;rendering;linux;kde;search-bar;version;interface;button|1|1276631|0|0|
+|https://support.mozilla.org/questions/1276635|phishing;scam;webcompat;freeze;froze;crash|1|1276635|0|            0| 
